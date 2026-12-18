@@ -5768,6 +5768,20 @@
         "searchArtist": "katyperry"
     },
     {
+        "name": "Houdini",
+        "artist": "Dua Lipa",
+        "duration": "3:42",
+        "url": "https://youtu.be/xLNgdX_7ND0?si=Y4PWJPY75GdVpbDE",
+        "original_url": null,
+        "image": "houdini",
+        "game": "other",
+        "amountOfDancers": 1,
+        "difficulty": 1,
+        "sinceVersion": 13,
+        "searchName": "houdini",
+        "searchArtist": "dualipa"
+    },
+    {
         "name": "How Do You Sleep",
         "artist": "Sam Smith",
         "duration": "3:20",
@@ -7544,6 +7558,20 @@
         "sinceVersion": 13,
         "searchName": "louder",
         "searchArtist": "donelektron&derek"
+    },
+    {
+        "name": "Love Again",
+        "artist": "Dua Lipa",
+        "duration": "4:37",
+        "url": "https://youtu.be/BriDH-Ycxyw",
+        "original_url": null,
+        "image": "love_again",
+        "game": "other",
+        "amountOfDancers": 1,
+        "difficulty": 2,
+        "sinceVersion": 13,
+        "searchName": "loveagain",
+        "searchArtist": "dualipa"
     },
     {
         "name": "Love Boat",
